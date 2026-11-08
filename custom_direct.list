@@ -19,3 +19,10 @@ DOMAIN-SUFFIX,firefox.com
 DOMAIN-SUFFIX,jd.com
 DOMAIN-SUFFIX,fnos.net
 DOMAIN-SUFFIX,smzdm.com
+
+#DDNS获取IP
+DOMAIN,myip.ipip.net
+DOMAIN-SUFFIX,oray.com
+DOMAIN,ip.3322.net
+DOMAIN,4.ipw.cn
+DOMAIN,v4.yinghualuo.cn
